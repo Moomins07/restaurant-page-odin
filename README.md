@@ -1,4 +1,6 @@
-# Ireine's shop!
+# The Emporium of Wonders
+
+Images and shop name replaced in December 2026. The code is unchanged.
 
 ## Overview
 

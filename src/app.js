@@ -1,8 +1,8 @@
 import './css/style.css'
-import HomeBg from './assets/home-pg.png'
-import Ireine1 from './assets/ireine1.png'
-import Ireine2 from './assets/ireine2.png'
-import Ireine3 from './assets/ireine3.png'
+import HomeBg from './assets/stone-wall.png'
+import Ireine1 from './assets/icon-home.png'
+import Ireine2 from './assets/icon-menu.png'
+import Ireine3 from './assets/icon-about.png'
 
 
 const images = [Ireine1, Ireine2, Ireine3]; // images map
